@@ -1,4 +1,4 @@
-Welcome to the SOEN341-team-project wiki for team 4!
+## **Welcome to the SOEN341-team-project wiki for team 4!**
 
 This is the repository of Team 4, 2022 winter term, SOEN341 section UU. The goal of this project is to make a simplified version of Amazon (online shopping website). Some core features of this website: browsing items, shopping cart function, checking out, etc. Extra features will be made in the future.
 
