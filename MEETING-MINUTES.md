@@ -1,0 +1,52 @@
+## **Meeting 1 - January 21st, 2022 @ 7:00pm 45 minutes - Sprint 1**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam, Zayneb Mehdi.
+
+**Main Purpose:** Voting on potential language and frameworks for the project and assigning members tasks. Also figuring out what some core features could be.
+
+**Meeting Notes:**
+* front-end technologies = HTML, CSS, JS
+* back-end technologies = PHP, SQL
+* tasks division 
+* setting a weekly meeting time
+* planning issues for the next Sprint
+
+**Sprint 1 Excel Sheet:** https://docs.google.com/spreadsheets/d/1W-Vwu8acNQIfLbHaUwlDPs_vttswEiPfjp850s6jMhI/edit#gid=0
+
+## **Meeting 2 - January 28th, 2022 @ 7:00pm 1 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam, Zayneb Mehdi.
+
+**Main Purpose:** Voting on templates and deciding the two core features to work on including the task breakdown of every story.
+
+**Meeting Notes:**
+* balanced workload 
+* project visualization
+* creating a story point system in excel sheets
+* assigning group members to story point tasks
+
+**Sprint 2 Excel Sheet:** https://docs.google.com/spreadsheets/d/1W-Vwu8acNQIfLbHaUwlDPs_vttswEiPfjp850s6jMhI/edit#gid=1005545108
+
+## **Meeting 3 - February 3rd, 2022 @ 6:00pm 2 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Pavithra Sivagnanasuntharam, Zayneb Mehdi.
+
+**Main Purpose:** Setting up XAMPP and running our front-end template using XAMPP.
+
+**Meeting Notes:** 
+* review login functionality
+* questions and answers to help each other and resolving issues on tasks
+* discussed what tools should be used to speed up our workflow
+
+## **Meeting 4 - February 4th, 2022 @ 7:00pm 1 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi.
+
+**Main Purpose:** Getting familiar with XAMPP and learning PHP.
+
+**Meeting Notes:** 
+* talked about assigned tasks
+* creating database table
+* reorganization of issues in line with the TA's feedback
+
+ 
