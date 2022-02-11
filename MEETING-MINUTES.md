@@ -49,4 +49,12 @@
 * creating database table
 * reorganization of issues in line with the TA's feedback
 
- 
+## **Meeting 5 - February 10th, 2022 @ 8:00pm 30 minutes - Sprint 2**
+
+**Attendees:** Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi, Asha Islam.
+
+**Main Purpose:** Reorganizing project tasks.
+
+**Meeting Notes:** 
+* forked the existing project
+* went over the existing tasks of the project and reorganized them amongst the team members
