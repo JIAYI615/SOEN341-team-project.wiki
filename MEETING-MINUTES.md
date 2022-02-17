@@ -58,3 +58,14 @@
 **Meeting Notes:** 
 * forked the existing project
 * went over the existing tasks of the project and reorganized them amongst the team members
+
+## **Meeting 6 - February 12th, 2022 @ 6:00pm 90 minutes - Sprint 2**
+
+**Attendees:** Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi, Asha Islam.
+
+**Main Purpose:** Rebuild the project and divide task.
+
+**Meeting Notes:** 
+* decided on the new template and technique used.
+* reallocated the tasks to team members
+* decided to apply pair programming.
