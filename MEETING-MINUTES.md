@@ -69,3 +69,13 @@
 * decided on the new template and technique used.
 * reallocated the tasks to team members
 * decided to apply pair programming.
+
+## **Meeting 7 - February 17th, 2022 @ 8:30pm 30 minutes - Sprint 2**
+
+**Attendees:** Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi, Asha Islam.
+
+**Main Purpose:** Wrap up for Sprint #2.
+
+**Meeting Notes:** 
+* went over the grading scheme for Sprint #2.
+* went over each user story that was accomplished for Sprint #2.
