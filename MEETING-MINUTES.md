@@ -79,3 +79,14 @@
 **Meeting Notes:** 
 * went over the grading scheme for Sprint #2.
 * went over each user story that was accomplished for Sprint #2.
+
+
+## **Meeting 8 - February 19th, 2022 @ 8:45pm 18 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi, Asha Islam.
+
+**Main Purpose:** Discussing the separation of the team
+
+**Meeting Notes:** 
+* Separated the team successfully.
+* Updated all the information on github.
