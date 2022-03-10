@@ -90,3 +90,30 @@
 **Meeting Notes:** 
 * Separated the team successfully.
 * Updated all the information on github.
+
+## **Meeting 9 - February 23th, 2022 @ 8:00pm 120 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Pair programming: Finishing the Epic story one
+
+**Meeting Notes:** 
+* Finishing the accessing details functions.
+
+## **Meeting 10 - March5, 2022 @ 7:30pm 120 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Pair programming: Doing the shopping cart functions
+
+**Meeting Notes:** 
+* Finishing most of the functions in Epic story two.
+
+## **Meeting 11 - March8, 2022 @ 8:30pm 150 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Pair programming: Finishing the shopping cart functions and doing the Travis CI test
+
+**Meeting Notes:** 
+* Finishing the Epic story two. Starting with the Travis CI test
