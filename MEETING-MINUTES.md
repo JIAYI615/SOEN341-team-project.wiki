@@ -117,3 +117,12 @@
 
 **Meeting Notes:** 
 * Finishing the Epic story two. Starting with the Travis CI test
+
+## **Meeting 12 - March14, 2022 @ 5:40pm 240 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Pair programming: Finishing the epic story 3: checking out
+
+**Meeting Notes:** 
+* Finishing the Epic story three.
