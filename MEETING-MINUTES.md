@@ -126,3 +126,12 @@
 
 **Meeting Notes:** 
 * Finishing the Epic story three.
+
+
+## **Meeting 13 - March17, 2022 @ 7:00pm 90 minutes - Sprint 3**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Go through the grading schema
+**Meeting Notes:** 
+* Check all the tasks.
