@@ -135,3 +135,35 @@
 **Main Purpose:** Go through the grading schema
 **Meeting Notes:** 
 * Check all the tasks.
+
+## **Meeting 14 - March24, 2022 @ 7:00pm 40 minutes - Sprint 4**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Go through the sprint 4 grading schema and decide the next meeting time
+**Meeting Notes:** 
+* Check all the tasks.
+
+## **Meeting 15 - April2, 2022 @ 6:00pm 300 minutes - Sprint 4**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Finish Epic story 4 and set up the testing environment
+**Meeting Notes:** 
+* Epic story 4 finished but according to the OS, can't set up the testing environment for every member.
+
+## **Meeting 16 - April4, 2022 @ 6:00pm 300 minutes - Sprint 4**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Writing unit tests and fix the block diagram
+**Meeting Notes:** 
+* unit tests finished, improve the block diagram
+
+## **Meeting 17 - April5, 2022 @ 9:30pm 120 minutes - Sprint 4**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Improve the block diagram and go through the presentation requirements.
+**Meeting Notes:** 
+* Iterate the block diagram to the third version and split the tasks of the presentation.
