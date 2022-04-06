@@ -10,3 +10,7 @@
    
    Apply K&R style
 
+### Space:
+
+  Have one space after the initialization of variables, the end of evaluations. If a line of code is too long, make it two lines or more.
+
