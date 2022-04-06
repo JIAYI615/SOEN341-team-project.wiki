@@ -167,3 +167,11 @@
 **Main Purpose:** Improve the block diagram and go through the presentation requirements.
 **Meeting Notes:** 
 * Iterate the block diagram to the third version and split the tasks of the presentation.
+
+## **Meeting 18 - April7, 2022 @ 6:30pm 60 minutes - Sprint 4**
+
+**Attendees:** Jiayi Chen, Zayneb Mehdi.
+
+**Main Purpose:** Go through sprint4 grading and finish the presentation.
+**Meeting Notes:** 
+* Finish sprint4 and the presentatioin
